@@ -1,6 +1,6 @@
 # Blogapp
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.21.
+A blog app is a publishing and reading platform where creators draft, organize, and share posts—and readers discover topics, search archives, and interact through comments or subscriptions
 
 ## Development server
 
