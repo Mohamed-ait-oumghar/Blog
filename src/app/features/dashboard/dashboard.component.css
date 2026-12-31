@@ -1,0 +1,37 @@
+:host {
+  display: block;
+  max-width: 820px;
+  margin: 24px auto;
+  padding: 24px;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #1f2937;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 1.6rem;
+  color: #111827;
+}
+
+h2 {
+  margin: 18px 0 10px;
+  font-size: 1.15rem;
+  color: #374151;
+}
+
+p {
+  margin: 8px 0;
+  padding: 10px 12px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+hr {
+  margin: 20px 0;
+  border: 0;
+  border-top: 1px solid #e5e7eb;
+}

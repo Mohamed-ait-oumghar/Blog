@@ -1,1 +1,15 @@
-<p>dashboard works!</p>
+<h1>User Dashboard</h1>
+
+<p>Username: {{ keycloak.getUsername() }}</p>
+
+<p>User ID: {{ keycloak.getUserId() }}</p>
+
+<p>Roles: {{ keycloak.getRoles().join(', ') }}</p>
+
+<hr>
+
+<h2>Spring Boot Response</h2>
+
+<p>{{ message$ | async }}</p>
+
+<p>{{ profile$ | async }}</p>
